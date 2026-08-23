@@ -650,3 +650,18 @@ for elemant in b.flutter
 
 > Buraya kadar sabırla okuduğunuz için teşekkür eder, bu yazının güncelleneceğinden ve devamının olacağından haberdar olmanızı isterim. :-)
 
+
+## 📊 Kod İstatistikleri
+
+<!-- ceran-loc:start -->
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Hariç: ceran-loc
+
+| Dosya | Kod | Yorum | Boş | Toplam |
+|---:|---:|---:|---:|---:|
+| 1 | **426** | 0 | 226 | 652 |
+
+| Uzantı | Kod | Yorum | Boş | Dosya | Pay |
+|---|---:|---:|---:|---:|---:|
+| `.md` | 426 | 0 | 226 | 1 | %100 |
+<!-- ceran-loc:end -->
