@@ -654,14 +654,14 @@ for elemant in b.flutter
 ## 📊 Kod İstatistikleri
 
 <!-- ceran-loc:start -->
-> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-11-27
 > Hariç: ceran-loc
 
 | Dosya | Kod | Yorum | Boş | Toplam |
 |---:|---:|---:|---:|---:|
-| 1 | **426** | 0 | 226 | 652 |
+| 1 | **435** | 2 | 230 | 667 |
 
 | Uzantı | Kod | Yorum | Boş | Dosya | Pay |
 |---|---:|---:|---:|---:|---:|
-| `.md` | 426 | 0 | 226 | 1 | %100 |
+| `.md` | 435 | 2 | 230 | 1 | %100 |
 <!-- ceran-loc:end -->
